@@ -14,9 +14,9 @@ mean one whose status is `ready`. `workflow_run` returns a job tracked like any 
 Only `workflows_list`, `workflow_get` and `workflow_run` are listed by default; approve and reject
 run through `scenario_tools_search` plus their executor lane. Connection and the core loop: the
 `scenario` skill. Creating, editing and publishing graphs: the `scenario-workflow-authoring` skill.
-If a sibling skill named here is missing from your available skills, ask the user to install it
-(`npx skills add scenario-labs/skills --skill <name>`); unattended, proceed from tool schemas and
-flag the gap.
+If a sibling skill named here is missing from your available skills, load it with `skill_get`
+(Scenario MCP) or ask the user to install it (https://github.com/scenario-labs/skills#install);
+unattended, proceed from tool schemas and flag the gap.
 
 ## Quick reference
 
@@ -68,7 +68,9 @@ contiguous nor ordered.
   lists and which surfaces only at run time as a 400 quoting the cap but not the input key. The dry
   run enforces the same validator at zero cost: route long texts through `dry_run=true` and shorten
   to fit rather than retrying verbatim, and with several string inputs bisect with dry runs to find
-  the offender.
+  the offender. The dry run also catches a prompt that a `transformText` node builds past the cap
+  with every input in range: shorten those inputs, or fix the graph per
+  `scenario-workflow-authoring`.
 - `workflow_get` wraps `inputs_definition`/`editor_info` in `workflow`; `workflows_list` wraps
   `inputs`/`editorInfo` in `workflows`.
 
@@ -92,9 +94,10 @@ contiguous nor ordered.
   inputs; report that error, not the payload.
 - Reading cost or attribution off the parent job: a finished workflow job bills `cuCost: 0` and
   lists `assetIds` with no per-model attribution. Every node ran as its own child job carrying the
-  real `cuCost` (together they equal the dry-run quote, except inside a `forEach` loop, whose dry
-  run prices one iteration), and `job_get` `verbose=true` on the workflow job returns
-  `metadata.flow` mapping each node to its child `jobId`, `modelId` and output asset ids.
+  real `cuCost` (together they equal the dry-run quote, less any quality-gate fee, except inside a
+  `forEach` loop, whose dry run prices one iteration), and `job_get` `verbose=true` on the workflow
+  job returns `metadata.flow` mapping each node to its child `jobId`, `modelId` and output asset
+  ids.
 - Sending a batch through a `file_array` input and expecting one output per item: whether the app
   loops is in its graph, not its inputs. Look for a `forEach` node ahead of the model in
   `editorInfo` (`for-each` in the compiled `flow`; the `workflows_list` record carries both, or

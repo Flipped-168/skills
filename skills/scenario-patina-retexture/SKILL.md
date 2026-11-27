@@ -23,9 +23,10 @@ belong to `scenario-textures`. Repainting a whole mesh with a 3D-to-3D texturing
 `scenario-3d` lane; this one keeps per-material control and editable Blender shaders. The agent's
 own steps stay on MCP; the bundled scripts (Blender 4.2 or newer, Python 3 with Pillow and numpy,
 ffmpeg) do the local repetition and never call Scenario. Connection and the core loop: the
-`scenario` skill. If a sibling skill named here is missing from your available skills, ask the user
-to install it (`npx skills add scenario-labs/skills --skill <name>`); unattended, proceed from tool
-schemas and flag the gap.
+`scenario` skill. If a sibling skill named here is missing from your available skills, load it with
+`skill_get` (Scenario MCP) or ask the user to install it
+(https://github.com/scenario-labs/skills#install); unattended, proceed from tool schemas and flag
+the gap.
 
 ## Quick reference
 
@@ -83,7 +84,8 @@ smoothness, and at authoring time the values were roughness (a brushed brass map
 matte gray one), so the label is the trap, not the data: `asset_display` that map for a family whose
 finish you know before touching `roughness_is_smoothness` in the manifest, which inverts it when
 true. `asset_download` each map (PNG by default) into `textures/<family>/<role>.png`, and record
-prompt, seed, job id, asset ids, scope pair, and billed `cuCost` under the manifest's `provenance`.
+prompt, seed, job id, asset ids, scope pair, and the `dry_run` quote under the manifest's
+`provenance`.
 
 ## Applying in Blender
 
