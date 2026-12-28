@@ -46,9 +46,10 @@ assets, and custom-trained models, for games, entertainment, and any creative ve
 
 The expert tools at the bottom of the list work differently: teams of skills that drive DCC (digital
 content creation) software and game engines installed on your machine (ZBrush, Blender, Maya, 3ds
-Max, Unreal Engine, Unity, Godot, Roblox Studio, After Effects), distilled from expert tutorials,
-conference talks, and official documentation. They need the application, not the Scenario MCP
-server, and each family folder's README records how it was built and how far it was verified.
+Max, Unreal Engine, Unity, Godot, Roblox Studio, After Effects, Photoshop), distilled from expert
+tutorials, conference talks, and official documentation. Most need only the application; the
+Photoshop family and the Blender blockout skill also use the Scenario MCP server for their
+generative steps. Each family folder's README records how it was built and how far it was verified.
 
 Skills follow the [Agent Skills](https://agentskills.io) format.
 
@@ -65,16 +66,32 @@ npx skills add scenario-labs/skills --skill scenario scenario-inspiration scenar
 **By role or goal.** [INSTALL.md](INSTALL.md) groups the skills by job, from 2D artist to producer,
 and by outcome, from game art to ChatGPT pets, with one command each.
 
+**claude.ai.** Add this repository as a plugin marketplace, then add the groups you need:
+
+1. Open **Plugins** (under **Customize** in some layouts), then **Add > Add marketplace**.
+2. Enter `https://github.com/scenario-labs/skills` and select **Sync**.
+3. Open a group, such as `06-socials`, and select **Add**. Start with one: every added skill loads
+   its description at startup.
+4. To get updates, open **Add > Manage marketplaces** and turn on **Sync automatically** in the
+   marketplace's menu.
+
+Each group but the expert tools brings the `scenario` skill and the Scenario connector. On a Team or
+Enterprise plan, an Owner adds the connector for the organization. Skip the expert tools there: they
+drive software on your computer.
+
 **Expert tools.** A family installs as one set, since its specialists import the lead skill's
 scripts: select its "Expert tools" group in the installer menu, or run the command in its family
 README ([ZBrush](skills/dcc/zbrush/README.md), [Blender](skills/dcc/blender/README.md),
 [Maya](skills/dcc/maya/README.md), [Unreal Engine](skills/game-engines/unreal/README.md),
 [Unity](skills/game-engines/unity/README.md), [Godot](skills/game-engines/godot/README.md),
 [Roblox Studio](skills/game-engines/roblox/README.md), [3ds Max](skills/dcc/3dsmax/README.md),
-[After Effects](skills/dcc/after-effects/README.md)).
+[After Effects](skills/dcc/after-effects/README.md), [Photoshop](skills/dcc/photoshop/README.md)).
 
 **Scenario for Blender.** The `scenario-blender` skill, for the extension's local MCP server,
 installs from the [extension's repository](https://github.com/scenario-labs/blender-plugin).
+
+**Scenario for Photoshop.** The `scenario-photoshop` skill, for the plugin's local MCP server,
+installs from the [plugin's repository](https://github.com/scenario-labs/photoshop-plugin).
 
 **Pick, or install one skill.**
 
@@ -541,6 +558,23 @@ variants.
 | [scenario-after-effects-tracking](skills/dcc/after-effects/scenario-after-effects-tracking/SKILL.md)                   | Tracking in After Effects: point and planar tracks, screen replacement, corner pins, Warp Stabilizer, 3D Camera Tracker                   |
 | [scenario-after-effects-typography](skills/dcc/after-effects/scenario-after-effects-typography/SKILL.md)               | Typography in After Effects: kinetic type, text animators and selectors, captions synced to audio, text that must fit                     |
 | [scenario-after-effects-vfx](skills/dcc/after-effects/scenario-after-effects-vfx/SKILL.md)                             | Effects in After Effects with built-in tools: glow, sparks, shockwaves, light rays, lightning, heat haze, smoke and flame                 |
+
+### Expert tools: Photoshop
+
+DCC software. A lead and six specialists that drive Adobe Photoshop 2026 on macOS through
+ExtendScript and Action Manager jobs, with Scenario models for the generative steps: selection edits
+and expand, upscale and restore, compositing and skin, key art and store capsules, product mockups,
+game textures and UI. Each toolkit has a live test suite run in Photoshop 27.11.
+
+| Skill                                                                                                  | Use it for                                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| [scenario-photoshop-expert](skills/dcc/photoshop/scenario-photoshop-expert/SKILL.md)                   | Photoshop lead: ExtendScript and Action Manager jobs, one History state per edit, Scenario round trip as layers, pixel gates, PSD audits      |
+| [scenario-photoshop-compositing](skills/dcc/photoshop/scenario-photoshop-compositing/SKILL.md)         | Photoshop compositing: cutouts and halos, Blend If and channel masks, contact and cast shadows, tone and grain match, skin after AI edits     |
+| [scenario-photoshop-game-art](skills/dcc/photoshop/scenario-photoshop-game-art/SKILL.md)               | Photoshop game art: seamless textures with tile checks, seam repair, PBR maps, channel packing to TGA, power-of-two export, 9-slice UI        |
+| [scenario-photoshop-generative-edit](skills/dcc/photoshop/scenario-photoshop-generative-edit/SKILL.md) | Photoshop selection edits with Scenario: inpaint, replace, remove, expand, tiles, masked placement with nothing changed outside               |
+| [scenario-photoshop-key-art](skills/dcc/photoshop/scenario-photoshop-key-art/SKILL.md)                 | Photoshop key art: thumbnails, store capsules, ads and posters at channel sizes, live type that fits, unsafe zones, size-capped export        |
+| [scenario-photoshop-mockups](skills/dcc/photoshop/scenario-photoshop-mockups/SKILL.md)                 | Photoshop mockups: smart-object placeholders fitted to four corners, design swaps, lighting and Displace from the product photo, batch export |
+| [scenario-photoshop-upscale-restore](skills/dcc/photoshop/scenario-photoshop-upscale-restore/SKILL.md) | Photoshop upscale and restore: candidate stacks against Preserve Details, identity and detail gates, aligned restores and colorize            |
 
 ## Example prompts
 
