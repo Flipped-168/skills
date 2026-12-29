@@ -253,6 +253,7 @@ Bharathy
 Biava
 Bieg
 Binormals
+Birefnet
 Bkgrd
 Blargis
 Blekoh
@@ -345,6 +346,7 @@ Demucs
 Denoiser
 Denoisers
 Deoccluder
+Descript
 Develuper
 Dewis
 Dharnyelpeter
@@ -398,6 +400,7 @@ Faucher
 Faucher's
 Favrel
 Ferro
+FeyNobg
 Filmakademie
 Flassari
 Flpv
@@ -427,6 +430,7 @@ Galffy
 Gambrell
 Gamemakin
 Gast
+Gaussians
 Geert
 Gergely
 Geschwindigkeit
@@ -531,6 +535,7 @@ Kerstin
 Ketra
 Khamash
 Khronos
+Kimi
 Kimodo
 Kiraly
 Kiraly's
@@ -612,6 +617,7 @@ Manesh
 Manny
 Marko
 Markowski
+Martelo
 Matsumoto
 Mauna
 Maxime
@@ -665,6 +671,7 @@ Nally
 Nanite
 Narkowicz
 Narukawa
+Naruto
 Nasolabial
 Naughtyy
 Nayar
@@ -688,6 +695,7 @@ Nima
 Nisky
 Noara
 Nobbs
+Nobg
 Noell
 Noland
 Noob
@@ -899,6 +907,7 @@ Sona
 Spannule
 Spannule's
 Speculars
+Sperid
 Sphynx
 Sponza
 Sprt
@@ -1071,6 +1080,7 @@ Zstd
 Zsub
 aabb
 abarichello
+adelay
 adge
 adtools
 aekit
@@ -1081,10 +1091,13 @@ aerendercore
 aerenders
 aescripts
 afade
+aloop
+amix
 anguli
 animbp
 aniso
 anthropics
+anullsrc
 apad
 appleid
 applovin
@@ -1107,6 +1120,7 @@ bigonial
 biharmonic
 bilal
 bilibin
+bilinearly
 binet
 binormals
 birp
@@ -1122,6 +1136,7 @@ bluu
 bmap
 bmesh
 bokeh
+bria
 byref
 camo
 captioner
@@ -1137,6 +1152,7 @@ coaxiality
 contrapposto
 coordsys
 coveragerc
+creatify
 criss
 csound
 cycs
@@ -1163,6 +1179,7 @@ desaturated
 desaturates
 desaturating
 desaturation
+descript
 destructibles
 desync
 desynchronized
@@ -1174,6 +1191,7 @@ ditko
 dkcgi
 dmrq
 dnach
+dreal
 dsdiv
 dsmax
 dsmaxbatch
@@ -1183,6 +1201,7 @@ dynamesh
 dynres
 dyntopo
 ebur
+ecommerce
 edemaistre
 edstudios
 elttob
@@ -1200,6 +1219,8 @@ fbaipublicfiles
 fcurve
 fcurves
 ffprobe
+fibo
+fleurs
 floreo
 fourcc
 fract
@@ -1226,20 +1247,24 @@ guillemets
 gular
 hailuo
 hasattr
+heavyhooved
 hergé
 hitem
 hlsl
 homography
+hooved
 hsgrey
 hstack
 htdemucs
 humanik
+hypot
 icosphere
 icospheres
 ijacobs
 imager
 imagers
 imgui
+imread
 inbetween
 ingame
 inlines
@@ -1255,6 +1280,7 @@ interstitials
 ints
 iridesce
 isinstance
+itchily
 itertools
 itoo
 jansson
@@ -1275,14 +1301,18 @@ kbps
 kenzo
 ketsu
 keyer
+kimi
+kimodo
 kling
 koma
+kore
 krea
 kuaishou
 lacunarity
 laggy
 lanczos
 layerize
+leanhooved
 legalizer
 lerp
 lerped
@@ -1301,6 +1331,9 @@ ligne
 limboai
 lkfs
 lmbake
+longanfengyue
+longanhuan
+longanlingxin
 lookdev
 lookdev's
 loras
@@ -1308,6 +1341,7 @@ lufs
 luhrmann
 luma
 luts
+lyria
 magick
 maketx
 mamoworld
@@ -1332,6 +1366,7 @@ misregistration
 mistagged
 miura
 mixamo
+mixamorig
 mlsd
 mocap
 moebius
@@ -1390,11 +1425,13 @@ pcall
 pdftoppm
 pheomelanin
 phonk
+phota
 physx
 pixol
 pixols
 pluggnsb
 pocacola
+pointerup
 polies
 polyop
 portra
@@ -1406,8 +1443,11 @@ previs
 procerus
 proresks
 proxified
+pruna
 psjs
 pyflakes
+pygltflib
+pyin
 pymel
 pymxs
 qtmax
@@ -1430,6 +1470,7 @@ rects
 redirector
 refmb
 refr
+refsr
 regenerable
 reimports
 relocators
@@ -1440,6 +1481,7 @@ remeshers
 remeshes
 remeshing
 removability
+remux
 reparent
 reparented
 reparenting
@@ -1492,7 +1534,9 @@ rigify
 rileyb
 riso
 risograph
+rmbg
 roas
+rodentia
 rrect
 sbegrenzungen
 sbsar
@@ -1503,6 +1547,7 @@ sdfgi
 segs
 seinen
 sempé
+setcpm
 sfar
 shengshu
 shfmt
@@ -1514,16 +1559,20 @@ sleitnick
 slerp
 smin
 smpte
+sourceful
 spammy
 spctl
 specularly
 speculars
+sperid
 sphn
 splotchiness
 squircle
 ssel
+ssml
 steamcmd
 sternocleidomastoid
+stft
 storezar
 strobing
 strokey
@@ -1547,6 +1596,7 @@ thock
 threed
 thresholded
 ticka
+tongyi
 toon
 tove
 traj
@@ -1656,6 +1706,7 @@ upscales
 upvalue
 urasawa
 ustwo
+uthana
 utrace
 uxml
 vace
@@ -1667,6 +1718,7 @@ veraktt
 verts
 vfbl
 vidu
+viggle
 virtualizes
 viseme
 vivox
@@ -1676,9 +1728,11 @@ vray
 vraylightmix
 vraymtl
 vrimg
+vsplat
 vsync
 washi
 wdth
+webgl
 webrtc
 webtoon
 webtoons
@@ -1696,6 +1750,7 @@ xfade
 xgen
 xhigh
 xpcall
+xunanchuan
 xxxhdpi
 yonkoma
 yuva
