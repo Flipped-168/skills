@@ -199,6 +199,7 @@ Agnieszka
 Aguiar
 Aguilera
 Aidan
+Akademisk
 Alessandro
 Alexa
 Alexandrov
@@ -238,6 +239,7 @@ BFECC
 BOTW
 BPOLY
 BPTC
+BRANZ
 BRDF
 BRNG
 BSDF
@@ -272,6 +274,7 @@ Bramwell
 Brejon
 Brejon's
 Brändström
+Buddleja
 Burchett
 Bystedt
 Bystedt's
@@ -288,6 +291,7 @@ COEP
 CPJKU
 CTEO
 CUDA
+Cadw
 Caillaud
 Caillaud's
 Cappiello
@@ -319,6 +323,7 @@ Cristiana
 Crytek
 Csolver
 Csound
+Cupa
 Cura
 Cyanilux
 Cycore
@@ -455,6 +460,7 @@ Gwizz
 HDRI
 HDRP
 HFOV
+HISM
 HKLM
 HLOD
 HLODs
@@ -466,6 +472,7 @@ Habib
 Hadi
 Hamorei
 Harmonix
+Hedera
 Helan
 Henning
 Henning's
@@ -502,6 +509,7 @@ Insta
 Instancer
 Interp
 Ioan
+Izba
 JHILL
 JNLM
 JOUER
@@ -617,6 +625,7 @@ Manesh
 Manny
 Marko
 Markowski
+Marmion
 Martelo
 Matsumoto
 Mauna
@@ -661,6 +670,7 @@ Mykaiju
 Myzta
 NFOR
 NGSP
+NHBC
 NPOT
 NURBS
 Nace
@@ -741,6 +751,7 @@ Oztalay
 Oztalay's
 Ozzi
 PBAKE
+PCSS
 PHLEARN
 PRNG
 PROJEKT
@@ -762,6 +773,7 @@ Piktiv
 Pitela
 Pixezy
 Pixologic
+Pizarras
 PlayableBehaviour
 Playz
 Plemya
@@ -793,6 +805,7 @@ Québec
 Qwen
 RAYC
 RETO
+RGBE
 RHIT
 RISO
 RMSE
@@ -862,6 +875,7 @@ SDFGI
 SKYL
 SMAA
 SMRT
+SPAB
 SPIR
 SRGB
 SSAO
@@ -891,6 +905,7 @@ Seumas
 Shao
 Sharma
 Shdw
+Shieling
 Shikong
 Shoota
 Shuriken
@@ -909,6 +924,7 @@ Spannule's
 Speculars
 Sperid
 Sphynx
+Spolia
 Sponza
 Sprt
 Squircle
@@ -1104,6 +1120,7 @@ applovin
 archs
 areaa
 areab
+arrises
 artic
 asetpts
 asyncio
@@ -1136,6 +1153,7 @@ bluu
 bmap
 bmesh
 bokeh
+bressummer
 bria
 byref
 camo
@@ -1154,11 +1172,13 @@ coordsys
 coveragerc
 creatify
 criss
+crucks
 csound
 cycs
 dapi
 dargelos
 davide
+davidii
 debuff
 decompacting
 defocus
@@ -1220,6 +1240,7 @@ fcurve
 fcurves
 ffprobe
 fibo
+flaunches
 fleurs
 floreo
 fourcc
@@ -1301,6 +1322,7 @@ kbps
 kenzo
 ketsu
 keyer
+khata
 kimi
 kimodo
 kling
@@ -1310,8 +1332,10 @@ krea
 kuaishou
 lacunarity
 laggy
+laminations
 lanczos
 layerize
+layings
 leanhooved
 legalizer
 lerp
@@ -1327,6 +1351,8 @@ libraqm
 libvorbis
 libvpx
 libx264
+ligger
+liggers
 ligne
 limboai
 lkfs
@@ -1380,6 +1406,7 @@ mscorlib
 mtex
 mtoa
 mult
+muqarnas
 mux
 muxed
 muxes
@@ -1389,6 +1416,7 @@ naoki
 nasojugal
 nasolabial
 nativization
+nativize
 nexrender
 ngons
 nihei
@@ -1423,6 +1451,7 @@ pangle
 pano
 pcall
 pdftoppm
+pgrep
 pheomelanin
 phonk
 phota
@@ -1473,6 +1502,7 @@ refr
 refsr
 regenerable
 reimports
+religiosa
 relocators
 remesh
 remeshed
@@ -1538,6 +1568,7 @@ rmbg
 roas
 rodentia
 rrect
+sarking
 sbegrenzungen
 sbsar
 scipy
@@ -1552,6 +1583,7 @@ sfar
 shengshu
 shfmt
 shiboken
+shippon
 shmup
 shojo
 shonen
@@ -1703,6 +1735,7 @@ unweld
 unwired
 upgrader
 upscales
+upstand
 upvalue
 urasawa
 ustwo
@@ -1732,6 +1765,7 @@ vsplat
 vsync
 washi
 wdth
+weatherings
 webgl
 webrtc
 webtoon
